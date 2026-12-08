@@ -9,7 +9,7 @@
 - Image Detection, Segmentation (YOLO, DETR)
 - Image & Video Generation (GAN, VAE, Diffusion)
 - Robotics, Reinforcement Learning
-- Speech & Singing Synthesis
+- Speech & Singing Voice Synthesis
 - Game Development, Shaders Programming, 3D Modeling
 
 ## ⚙️ Tools & Frameworks
