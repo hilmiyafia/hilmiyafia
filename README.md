@@ -10,7 +10,7 @@
 - Image & Video Generation (GAN, VAE, Diffusion)
 - Robotics, Reinforcement Learning
 - Speech & Singing Synthesis
-- Game Development, Shaders Writing, 3D Modeling
+- Game Development, Shaders Programming, 3D Modeling
 
 ## ⚙️ Tools & Frameworks
 
