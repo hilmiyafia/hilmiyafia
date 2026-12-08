@@ -1,4 +1,30 @@
-## Hi there 👋
+# Hello People! I'm Hilmi Yafi 🤗
+
+🎓 BEng Electrical Engineering (Signal Processing) from Universitas Gadjah Mada, Indonesia <br>
+💻 I'm passionate about machine learning and computer vision <br>
+🎮 I also do game development as a hobby
+
+## 💖 Interests
+
+- Image Detection, Segmentation (YOLO, DETR)
+- Image & Video Generation (GAN, VAE, Diffusion)
+- Robotics, Reinforcement Learning
+- Speech & Singing Synthesis
+- Game Development, Shaders Writing, 3D Modeling
+
+## ⚙️ Tools & Frameworks
+
+- Python, PyTorch, OpenCV
+- Arduino, Raspberry Pi, ESP32, Atmel Studio
+- Unity3D, C#, Unreal Engine, C++, HLSL
+- Blender, Fusion 360
+- Dart, Flutter, Flame Engine
+
+## 📫 Links
+
+- LinkedIn: https://www.linkedin.com/in/hilmiyafia/
+- Portfolio: https://hilmiyafia.github.io/
+- YouTube: https://www.youtube.com/@hilmiyafia
 
 <!--
 **hilmiyafia/hilmiyafia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
