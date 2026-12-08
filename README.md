@@ -4,6 +4,12 @@
 💻 I'm passionate about machine learning and computer vision <br>
 🎮 I also do game development as a hobby
 
+## 🔬 What I'm Currently Doing
+
+- 📚 Learning about reinforcement learning, transformer, and NLP
+- 🎶 Developing my own neural vocoder for Gitakita
+- 🐱 Training a cat image generator
+
 ## 💖 Interests
 
 - Image Detection, Segmentation (YOLO, DETR, U-NET)
