@@ -8,7 +8,7 @@
 
 - 📚 Learning about reinforcement learning, transformer, and NLP
 - 🎶 Developing my own neural vocoder for Gitakita
-- 🐱 Training a cat image generator
+- 🐱 Training an image generator
 
 ## 💖 Interests
 
