@@ -16,13 +16,13 @@
 - Image & Video Generation (GAN, VAE, Diffusion)
 - Robotics, Reinforcement Learning
 - Speech & Singing Voice Synthesis
-- Game Development, Shaders Programming, 3D Modeling
+- Game Development, Shaders Programming, Augmented Reality
 
 ## ⚙️ Tools & Frameworks
 
 - Python, PyTorch, OpenCV
 - Arduino, Raspberry Pi, ESP32, Atmel Studio
-- Unity3D, C#, Unreal Engine, C++, HLSL
+- Unity3D, C#, Unreal Engine, C++, HLSL, ARCore
 - Blender, Fusion 360
 - Dart, Flutter, Flame Engine
 
