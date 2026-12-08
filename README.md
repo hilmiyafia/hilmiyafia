@@ -6,7 +6,7 @@
 
 ## 💖 Interests
 
-- Image Detection, Segmentation (YOLO, DETR)
+- Image Detection, Segmentation (YOLO, DETR, U-NET)
 - Image & Video Generation (GAN, VAE, Diffusion)
 - Robotics, Reinforcement Learning
 - Speech & Singing Voice Synthesis
